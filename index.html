@@ -142,6 +142,20 @@
     .footer-inner { max-width: 1100px; margin: auto; }
     footer p { margin: 5px 0; }
     footer a { color: white; }
+
+    .video-card {
+      background: white; border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 24px; box-shadow: var(--shadow);
+    }
+    .video-player {
+      display: block; width: 100%; max-height: 520px; background: #101820;
+      border-radius: 14px; margin: 18px 0; aspect-ratio: 16 / 9;
+    }
+    .video-help {
+      background: var(--blue-light); border-left: 6px solid var(--blue);
+      border-radius: 12px; padding: 16px 20px; margin-top: 18px;
+    }
+    .video-help p { margin: 6px 0; }
     @media (max-width: 760px) {
       body { font-size: 18px; }
       .topbar { position: static; }
@@ -184,6 +198,7 @@
         <a href="#passwords">Пароли</a>
         <a href="#help">Что делать</a>
         <a href="#questions">Вопросы</a>
+        <a href="#videos">Видео</a>
         <a href="#contacts">Контакты</a>
       </nav>
     </div>
@@ -344,6 +359,26 @@
         <summary>Что делать, если родственник просит срочно перевести деньги?</summary>
         <p>Не спешите. Позвоните родственнику по сохранённому номеру или свяжитесь с ним лично. Аккаунт человека могли взломать.</p>
       </details>
+    </section>
+
+    <section id="videos" aria-labelledby="videos-title">
+      <h2 id="videos-title">Полезные видео</h2>
+      <p class="lead">Здесь можно посмотреть видеоурок о том, как безопасно пользоваться интернетом. Видео можно остановить или включить повторно с помощью кнопок плеера.</p>
+      <div class="video-card">
+        <h3>Видеоурок по цифровой безопасности</h3>
+        <video class="video-player" controls preload="metadata" playsinline>
+          <source src="video.mp4" type="video/mp4">
+          Ваш браузер не поддерживает воспроизведение видео. Попробуйте открыть сайт в другом браузере.
+        </video>
+        <div class="video-help">
+          <strong>Как добавить своё видео на сайт</strong>
+          <p>1. Подготовьте видео в формате MP4.</p>
+          <p>2. Назовите файл <strong>video.mp4</strong>.</p>
+          <p>3. Загрузите его в тот же репозиторий GitHub, где находится файл <strong>index.html</strong> — в корневую папку (root).</p>
+          <p>4. После публикации сайта видео появится в этом разделе.</p>
+          <p><strong>Важно:</strong> если файл видео называется иначе, измените имя <strong>video.mp4</strong> в строке source на точное имя своего файла.</p>
+        </div>
+      </div>
     </section>
 
     <section id="contacts" aria-labelledby="contacts-title">
